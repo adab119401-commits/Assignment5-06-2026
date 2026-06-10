@@ -1,0 +1,15 @@
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\bin\Debug\net8.0\Assignment5-06-2026.exe
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\bin\Debug\net8.0\Assignment5-06-2026.deps.json
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\bin\Debug\net8.0\Assignment5-06-2026.runtimeconfig.json
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\bin\Debug\net8.0\Assignment5-06-2026.dll
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\bin\Debug\net8.0\Assignment5-06-2026.pdb
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\obj\Debug\net8.0\Assignment5-06-2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\obj\Debug\net8.0\Assignment5-06-2026.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\obj\Debug\net8.0\Assignment5-06-2026.AssemblyInfo.cs
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\obj\Debug\net8.0\Assignment5-06-2026.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\obj\Debug\net8.0\Assignment5-06-2026.dll
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\obj\Debug\net8.0\refint\Assignment5-06-2026.dll
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\obj\Debug\net8.0\Assignment5-06-2026.pdb
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\obj\Debug\net8.0\Assignment5-06-2026.genruntimeconfig.cache
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\obj\Debug\net8.0\ref\Assignment5-06-2026.dll
+C:\Users\DELL\source\repos\Assignment5-06-2026\Assignment5-06-2026\obj\Debug\net8.0\Assignment5-06-2026.sourcelink.json
